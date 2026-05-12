@@ -1,0 +1,492 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OOP_Project\\ConsoleApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\BookStoreMedia.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\BookStoreMedia.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\BookStoreMedia.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\BookStoreMedia.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\FileInventory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\FileInventory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\FileInventory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\FileInventory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\LabHardware.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\LabHardware.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\LabHardware.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\LabHardware.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CafeteriaPerishables.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\CafeteriaPerishables.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CafeteriaPerishables.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\CafeteriaPerishables.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Resources.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Resources.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Staff.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Staff.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Resources.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Resources.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\OrderItem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\OrderItem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\OrderItem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\OrderItem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CardPayment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\CardPayment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CardPayment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\CardPayment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CashPayment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\CashPayment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Payment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Payment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Order.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Order.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Order.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Order.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CashPayment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\CashPayment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Delivery.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Delivery.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Student.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Student.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Payment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Payment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Staff.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Staff.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\User.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\User.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Student.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Student.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\User.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\User.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80596EAA-10D1-4916-A88E-F48B5D1F5585}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\ConsoleApplication1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CafeteriaPerishables.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CafeteriaPerishables.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\CafeteriaPerishables.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CafeteriaPerishables.h",
+              "RelativeToolTip": "ConsoleApplication1\\CafeteriaPerishables.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T20:21:16.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CafeteriaPerishables.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CafeteriaPerishables.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\CafeteriaPerishables.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CafeteriaPerishables.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\CafeteriaPerishables.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T20:28:08.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LabHardware.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\LabHardware.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\LabHardware.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\LabHardware.h",
+              "RelativeToolTip": "ConsoleApplication1\\LabHardware.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T20:12:56.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LabHardware.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\LabHardware.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\LabHardware.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\LabHardware.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\LabHardware.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T20:14:21.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileInventory.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\FileInventory.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\FileInventory.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\FileInventory.h",
+              "RelativeToolTip": "ConsoleApplication1\\FileInventory.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-12T11:16:44.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileInventory.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\FileInventory.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\FileInventory.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\FileInventory.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\FileInventory.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-12T11:18:42.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookStoreMedia.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\BookStoreMedia.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\BookStoreMedia.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\BookStoreMedia.h",
+              "RelativeToolTip": "ConsoleApplication1\\BookStoreMedia.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T19:57:21.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookStoreMedia.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\BookStoreMedia.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\BookStoreMedia.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\BookStoreMedia.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\BookStoreMedia.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T20:01:11.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Resources.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Resources.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Resources.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Resources.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\Resources.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T19:53:28.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Staff.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Staff.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Staff.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Staff.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\Staff.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T21:11:40.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Resources.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Resources.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Resources.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Resources.h",
+              "RelativeToolTip": "ConsoleApplication1\\Resources.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T19:35:38.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderItem.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\OrderItem.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\OrderItem.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\OrderItem.h",
+              "RelativeToolTip": "ConsoleApplication1\\OrderItem.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T21:29:18.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderItem.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\OrderItem.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\OrderItem.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\OrderItem.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\OrderItem.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-12T10:45:47.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CardPayment.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CardPayment.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\CardPayment.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CardPayment.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\CardPayment.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-12T10:54:41.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CardPayment.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CardPayment.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\CardPayment.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CardPayment.h",
+              "RelativeToolTip": "ConsoleApplication1\\CardPayment.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T21:21:51.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CashPayment.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CashPayment.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\CashPayment.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CashPayment.h",
+              "RelativeToolTip": "ConsoleApplication1\\CashPayment.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T21:21:29.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Payment.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Payment.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Payment.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Payment.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\Payment.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T21:20:26.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Order.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Order.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Order.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Order.h",
+              "RelativeToolTip": "ConsoleApplication1\\Order.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T21:17:42.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Order.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Order.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Order.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Order.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\Order.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-12T10:56:49.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CashPayment.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CashPayment.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\CashPayment.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\CashPayment.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\CashPayment.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T21:23:04.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Payment.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Payment.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Payment.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Payment.h",
+              "RelativeToolTip": "ConsoleApplication1\\Payment.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T21:19:09.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delivery.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Delivery.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Delivery.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Delivery.h",
+              "RelativeToolTip": "ConsoleApplication1\\Delivery.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T21:25:23.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Student.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Student.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Student.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Student.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\Student.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T21:08:56.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Staff.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Staff.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Staff.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Staff.h",
+              "RelativeToolTip": "ConsoleApplication1\\Staff.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T21:05:42.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Student.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Student.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\Student.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\Student.h",
+              "RelativeToolTip": "ConsoleApplication1\\Student.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T21:05:22.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\User.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\User.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\User.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\User.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T20:53:55.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "User.h",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\User.h",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\User.h",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\User.h",
+              "RelativeToolTip": "ConsoleApplication1\\User.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-11T20:46:26.673Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ConsoleApplication1.cpp",
+              "DocumentMoniker": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication1\\ConsoleApplication1.cpp",
+              "ToolTip": "D:\\OOP_Project\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp",
+              "RelativeToolTip": "ConsoleApplication1\\ConsoleApplication1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-11T19:33:40.674Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
