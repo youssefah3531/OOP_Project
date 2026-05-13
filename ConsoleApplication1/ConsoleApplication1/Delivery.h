@@ -14,4 +14,7 @@ public:
 	Delivery(int id, string addr, double fee, string driver);
 	void displayDeliveryInfo();
 	double getDeliveryFee();
+	int getDeliveryId();
+	string& getAddress();
+	string& getDriverName();
 };

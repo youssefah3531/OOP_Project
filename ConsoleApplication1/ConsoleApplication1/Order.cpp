@@ -61,6 +61,26 @@ void Order::addItem(Resources* resource, int quantity)
     item->setUnitPrice(resource->get_price());
     items.push_back(item);
 }
+void Order::restoreItem(Resources* resource, int quantity, double unitPrice)
+{
+    if (resource == nullptr || quantity <= 0)
+        return;
+    OrderItem* item = new OrderItem();
+    item->restoreFromFile(resource, quantity, unitPrice);
+    items.push_back(item);
+}
+Payment* Order::getPayment()
+{
+    return payment;
+}
+Delivery* Order::getDelivery()
+{
+    return delivery;
+}
+const vector<OrderItem*>& Order::getItems() const
+{
+    return items;
+}
 double Order::calculateSubtotal()
 {
     double total = 0;

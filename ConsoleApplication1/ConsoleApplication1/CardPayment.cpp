@@ -5,6 +5,11 @@ void CardPayment::setCardNumber(string num)
 	cardNumber = num;
 }
 
+string CardPayment::getCardNumber()
+{
+	return cardNumber;
+}
+
 bool CardPayment::validateCard()
 {
 	if (cardNumber.size() != 16)

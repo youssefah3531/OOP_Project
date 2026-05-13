@@ -21,3 +21,18 @@ double Delivery::getDeliveryFee()
 {
 	return deliveryFee;
 }
+
+int Delivery::getDeliveryId()
+{
+	return deliveryId;
+}
+
+string& Delivery::getAddress()
+{
+	return address;
+}
+
+string& Delivery::getDriverName()
+{
+	return driverName;
+}

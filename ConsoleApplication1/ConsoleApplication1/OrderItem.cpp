@@ -22,6 +22,28 @@ void OrderItem::setUnitPrice(double price)
 	unitPriceAtPurchase = price;
 }
 
+int OrderItem::getResourceId()
+{
+	return resources != nullptr ? resources->get_id() : -1;
+}
+
+int OrderItem::getQuantity()
+{
+	return quantity;
+}
+
+int OrderItem::getUnitPriceAtPurchase()
+{
+	return unitPriceAtPurchase;
+}
+
+void OrderItem::restoreFromFile(Resources* p, int quantity, double unitPrice)
+{
+	resources = p;
+	this-> quantity = quantity;
+	unitPriceAtPurchase = unitPrice;
+}
+
 int OrderItem::calculateItemTotal()
 {
 	return quantity * unitPriceAtPurchase;

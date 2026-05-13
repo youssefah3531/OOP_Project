@@ -2,6 +2,7 @@
 #include "Resources.h"
 #include <string>
 #include <iostream>
+class Resources;
 class LabHardware :public Resources
 {
 private:

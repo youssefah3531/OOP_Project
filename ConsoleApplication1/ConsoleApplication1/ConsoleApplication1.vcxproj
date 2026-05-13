@@ -130,6 +130,8 @@
     <ClCompile Include="ConsoleApplication1.cpp" />
     <ClCompile Include="Delivery.cpp" />
     <ClCompile Include="FileInventory.cpp" />
+    <ClCompile Include="FileOrders.cpp" />
+    <ClCompile Include="FileUsers.cpp" />
     <ClCompile Include="LabHardware.cpp" />
     <ClCompile Include="Order.cpp" />
     <ClCompile Include="OrderItem.cpp" />
@@ -146,6 +148,8 @@
     <ClInclude Include="CashPayment.h" />
     <ClInclude Include="Delivery.h" />
     <ClInclude Include="FileInventory.h" />
+    <ClInclude Include="FileOrders.h" />
+    <ClInclude Include="FileUsers.h" />
     <ClInclude Include="LabHardware.h" />
     <ClInclude Include="Order.h" />
     <ClInclude Include="OrderItem.h" />

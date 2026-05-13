@@ -33,6 +33,10 @@ public:
     string getStatus();
     User* getUser();
     void addItem(Resources* resource, int quantity);
+    void restoreItem(Resources* resource, int quantity, double unitPrice);
+    Payment* getPayment();
+    Delivery* getDelivery();
+    const vector<OrderItem*>& getItems() const;
     double calculateSubtotal();
     double calculateFinalTotal();
     void printInvoice();
