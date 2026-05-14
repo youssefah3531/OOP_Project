@@ -14,7 +14,7 @@ double Staff::getDiscountRate()
 
 void Staff::displayInfo()
 {
-    cout << "Premium Customer:" << endl;
+    cout << "Staff:" << endl;
     cout << "  ID: " << getCustomerId() << endl;
     cout << "  Name: " << getName() << endl;
     cout << "  Discount Rate: " << (discountRate * 100) << "%" << endl;

@@ -17,7 +17,55 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include <thread>
+#include <mutex>
+#include <atomic>
+#include <chrono>
 using namespace std;
+
+mutex coutMutex;
+mutex inventoryMutex;
+atomic<bool> running(true);
+atomic<int> sessionSeconds(0);
+
+void sessionTimer()
+{
+    while (running)
+    {
+        this_thread::sleep_for(chrono::seconds(1));
+        sessionSeconds++;
+    }
+}
+
+void inventoryMonitor(vector<Resources*>& inventory)
+{
+    const int LOW_STOCK_THRESHOLD = 3;
+    const int CHECK_INTERVAL_SECONDS = 15;
+
+    while (running)
+    {
+        this_thread::sleep_for(chrono::seconds(CHECK_INTERVAL_SECONDS));
+        if (!running) break;
+
+        lock_guard<mutex> lock(inventoryMutex);
+        bool anyLow = false;
+        for (auto r : inventory)
+        {
+            if (r->get_stock() <= LOW_STOCK_THRESHOLD)
+            {
+                if (!anyLow)
+                {
+                    lock_guard<mutex> coutLock(coutMutex);
+                    cout << "\n[Monitor] Low stock alert:" << endl;
+                    anyLow = true;
+                }
+                lock_guard<mutex> coutLock(coutMutex);
+                cout << "[Monitor] Resource ID " << r->get_id()
+                    << " has only " << r->get_stock() << " unit(s) left." << endl;
+            }
+        }
+    }
+}
 
 int main()
 {
@@ -25,6 +73,9 @@ int main()
     vector<User*>      users;
     vector<Order*>     orders;
     int orderCounter = 0;
+
+    thread timerThread(sessionTimer);
+    thread monitorThread(inventoryMonitor, ref(inventory));
 
     try {
         loadFromFile(inventory);
@@ -89,7 +140,9 @@ int main()
                 Resources* r = nullptr;
 
                 if (type == 1)
+                {
                     r = new BookStoreMedia();
+                }
                 else if (type == 2)
                     r = new CafeteriaPerishables();
                 else if (type == 3)
@@ -97,8 +150,40 @@ int main()
                 else
                     throw runtime_error("Invalid resource type");
 
-                r->add_product();
-                inventory.push_back(r);
+                lock_guard<mutex> lock(inventoryMutex);
+                if (inventory.size() == 0)
+                {
+                    r->add_product();
+                    inventory.push_back(r);
+                }
+                else {
+                    cout << "What do you want to add\n1- Exist Product\n2- New Product " << endl;
+                    int addchoice;
+                    cin >> addchoice;
+                    if (addchoice == 1)
+                    {
+                        int setid;
+                        int setqunat;
+                        cout << "Enter the id of the resource: " << endl;
+                        cin >> setid;
+                        cout << "Enter the quantity: " << endl;
+                        cin >> setqunat;
+                        r->set_id(setid);
+                        r->set_stock(setqunat);
+                        for (size_t i = 0; i < inventory.size(); i++)
+                        {
+                            if (r->get_id() == inventory[i]->get_id())
+                            {
+                                inventory[i]->set_stock(r->get_stock() + inventory[i]->get_stock());
+                            }
+                        }
+                    }
+                    else if (addchoice == 2)
+                    {
+                        r->add_product();
+                        inventory.push_back(r);
+                    }
+                }
                 saveToFile(inventory);
                 cout << "Resource added successfully." << endl;
                 break;
@@ -110,6 +195,7 @@ int main()
                     cout << "No resources available." << endl;
                     break;
                 }
+                lock_guard<mutex> lock(inventoryMutex);
                 for (auto r : inventory)
                     r->display();
                 break;
@@ -147,14 +233,10 @@ int main()
                 }
                 else
                 {
-                    double rate;
-                    cout << "Enter discount rate (e.g. 0.1 for 10%): ";
-                    if (!(cin >> rate) || rate < 0 || rate > 1)
-                        throw runtime_error("Invalid discount rate. Must be between 0 and 1.");
                     Staff* st = new Staff();
                     st->setCustomerId(id);
                     st->setCustomerName(name);
-                    st->setDiscountRate(rate);
+                    st->setDiscountRate(0.1);
                     u = st;
                     cout << "Staff member added." << endl;
                 }
@@ -197,8 +279,11 @@ int main()
                 User* selectedUser = users[userIdx - 1];
                 Order* order = new Order(++orderCounter, "2026-05-13", "Confirmed", selectedUser);
 
-                for (auto r : inventory)
-                    r->display();
+                {
+                    lock_guard<mutex> lock(inventoryMutex);
+                    for (auto r : inventory)
+                        r->display();
+                }
 
                 int more = 1;
                 while (more == 1) {
@@ -209,6 +294,7 @@ int main()
                     if (!(cin >> qty)) throw runtime_error("Invalid quantity");
 
                     bool found = false;
+                    lock_guard<mutex> lock(inventoryMutex);
                     for (auto r : inventory) {
                         if (r->get_id() == rid) {
                             found = true;
@@ -270,7 +356,10 @@ int main()
 
                 order->printInvoice();
                 orders.push_back(order);
-                saveToFile(inventory);
+                {
+                    lock_guard<mutex> lock(inventoryMutex);
+                    saveToFile(inventory);
+                }
 
                 FileOrders fo;
                 fo.saveOrders(orders);
@@ -290,8 +379,12 @@ int main()
 
             case 0:
             {
+                int mins = sessionSeconds / 60;
+                int secs = sessionSeconds % 60;
+                cout << "Session duration: " << mins << " min(s) " << secs << " sec(s)." << endl;
                 cout << "Saving data..." << endl;
                 try {
+                    lock_guard<mutex> lock(inventoryMutex);
                     saveToFile(inventory);
                     FileUsers fu;
                     fu.saveUsers(users);
@@ -319,6 +412,10 @@ int main()
         }
 
     } while (choice != 0);
+
+    running = false;
+    timerThread.join();
+    monitorThread.join();
 
     for (auto o : orders)    delete o;
     for (auto u : users)     delete u;

@@ -1,21 +1,4 @@
-﻿  BookStoreMedia.cpp
-  CafeteriaPerishables.cpp
-  CardPayment.cpp
-  CashPayment.cpp
-  ConsoleApplication1.cpp
-  Delivery.cpp
-  FileInventory.cpp
-  FileOrders.cpp
-  FileUsers.cpp
-  LabHardware.cpp
-  Order.cpp
-  OrderItem.cpp
-D:\OOP_Project\ConsoleApplication1\ConsoleApplication1\OrderItem.cpp(37,9): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
-D:\OOP_Project\ConsoleApplication1\ConsoleApplication1\OrderItem.cpp(49,18): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
-  Payment.cpp
-  Resources.cpp
-  Staff.cpp
-  Student.cpp
+﻿  ConsoleApplication1.cpp
   User.cpp
   Generating Code...
   ConsoleApplication1.vcxproj -> D:\OOP_Project\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe

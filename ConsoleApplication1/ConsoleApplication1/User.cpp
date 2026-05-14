@@ -12,7 +12,7 @@ void User::setCustomerName(string n)
 
 int User::getCustomerId()
 {
-	return 0;
+	return userid;
 }
 
 string User::getName()
