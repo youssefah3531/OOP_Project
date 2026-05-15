@@ -22,7 +22,6 @@
 #include <atomic>
 #include <chrono>
 using namespace std;
-
 mutex coutMutex;
 mutex inventoryMutex;
 atomic<bool> running(true);
